@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light;
+  background: rgb(26, 27, 31);
+  color: rgb(244, 246, 250);
+  font-family: Inter, "Inter Fallback", -apple-system, sans-serif;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  overflow: auto;
+  background: rgb(26, 27, 31);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: start center;
+  background: rgb(26, 27, 31);
+  overflow: auto;
+}
+
+.stage {
+  position: relative;
+  width: var(--capture-width);
+  height: var(--capture-height);
+  overflow: hidden;
+  background: rgb(26, 27, 31);
+  transform-origin: top center;
+}
+
+.box-layer,
+.text-layer,
+.image-layer {
+  position: absolute;
+  overflow: hidden;
+}
+
+.box-layer {
+  color: transparent;
+  pointer-events: none;
+}
+
+.text-layer {
+  white-space: pre-wrap;
+  text-decoration: none;
+  z-index: 20;
+}
+
+.image-layer {
+  display: block;
+  z-index: 10;
+}
+
+@media (max-width: 1440px) {
+  .shell {
+    justify-content: start;
+  }
+}

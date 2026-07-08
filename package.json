@@ -1,0 +1,42 @@
+{
+  "name": "@lvrged/pi-recreate-site",
+  "version": "0.1.0",
+  "description": "Pi package and autonomous harness for recreating the currently visible browser screen as a local Svelte project.",
+  "type": "module",
+  "private": true,
+  "keywords": [
+    "pi-package",
+    "pi",
+    "website-recreation",
+    "playwright",
+    "svelte"
+  ],
+  "bin": {
+    "pi-recreate-site": "./bin/recreate-site.js",
+    "pi-recreate-site-purge": "./bin/recreate-site-purge.js"
+  },
+  "scripts": {
+    "recreate-site": "node ./bin/recreate-site.js",
+    "purge": "node ./bin/recreate-site-purge.js",
+    "check": "tsc --noEmit && node --check ./src/harness.js && node --check ./bin/recreate-site.js && node --check ./bin/recreate-site-purge.js",
+    "test:smoke": "node ./bin/recreate-site.js https://example.com --headless --max-wait-ms 8000 --settle-ms 1200 --output-dir ./.tmp/smoke --profile-dir ./.tmp/profile --keep-browser=false"
+  },
+  "dependencies": {
+    "pixelmatch": "^7.1.0",
+    "playwright": "^1.56.1",
+    "pngjs": "^7.0.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  }
+}

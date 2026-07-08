@@ -1,0 +1,24 @@
+# Local secrets and env material
+/secrets/
+/fideltelegram/
+.env
+.env.*
+*.env
+!.env.example
+
+# Local tool/build state
+/runs/
+.alchemy/
+.wrangler/
+.vercel/
+.svelte-kit/
+.next/
+build/
+dist/
+node_modules/
+**/node_modules/
+.tmp/
+
+# OS/editor noise
+.DS_Store
+*.swp

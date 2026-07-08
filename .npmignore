@@ -1,0 +1,12 @@
+secrets/
+fideltelegram/
+sites/
+runs/
+node_modules/
+.tmp/
+.cache/
+.env
+.env.*
+*.env
+*.log
+.DS_Store
