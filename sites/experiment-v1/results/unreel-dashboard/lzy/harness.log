@@ -1,0 +1,10 @@
+[recreate-site] Run artifacts: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/artifacts
+[recreate-site] Editable site project: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/site
+[recreate-site] Profile: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/profile
+[recreate-site] Opening https://academy.unreel.ai/dashboard
+[recreate-site] Installing generated project dependencies...
+[recreate-site] Original screenshot: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/artifacts/captures/original.png
+[recreate-site] Final screenshot: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/artifacts/comparison/final.png
+[recreate-site] Rebuilt project: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/site
+[recreate-site] Report: /home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/artifacts/REPORT.md
+[recreate-site] Visual difference: 7.02% (/home/corp/lvrged/sites/experiment-v1/results/unreel-dashboard/lzy/artifacts/comparison/diff.png)

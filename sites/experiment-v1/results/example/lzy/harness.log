@@ -1,0 +1,10 @@
+[recreate-site] Run artifacts: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/artifacts
+[recreate-site] Editable site project: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/site
+[recreate-site] Profile: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/profile
+[recreate-site] Opening https://example.com
+[recreate-site] Installing generated project dependencies...
+[recreate-site] Original screenshot: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/artifacts/captures/original.png
+[recreate-site] Final screenshot: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/artifacts/comparison/final.png
+[recreate-site] Rebuilt project: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/site
+[recreate-site] Report: /home/corp/lvrged/sites/experiment-v1/results/example/lzy/artifacts/REPORT.md
+[recreate-site] Visual difference: 0.19% (/home/corp/lvrged/sites/experiment-v1/results/example/lzy/artifacts/comparison/diff.png)

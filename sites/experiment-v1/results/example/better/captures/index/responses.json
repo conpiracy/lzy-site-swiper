@@ -1,0 +1,9 @@
+[
+  {
+    "url": "https://example.com/",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document",
+    "contentType": "text/html"
+  }
+]

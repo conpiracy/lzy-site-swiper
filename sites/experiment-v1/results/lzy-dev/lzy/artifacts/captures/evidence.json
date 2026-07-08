@@ -1,0 +1,994 @@
+{
+  "url": "https://lzy.dev/",
+  "title": "lzy.dev",
+  "viewport": {
+    "width": 1440,
+    "height": 1000,
+    "deviceScaleFactor": 1
+  },
+  "body": {
+    "backgroundColor": "rgb(255, 255, 255)",
+    "color": "rgb(17, 17, 17)",
+    "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif"
+  },
+  "boxes": [
+    {
+      "tag": "aside",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 384,
+        "height": 1000
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "main",
+      "rect": {
+        "x": 384,
+        "y": 0,
+        "width": 672,
+        "height": 1000
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "grid",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(255, 255, 255, 0.94)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "header",
+      "rect": {
+        "x": 416,
+        "y": 48,
+        "width": 608,
+        "height": 48
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "grid",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "1px solid rgb(215, 215, 215)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "section",
+      "rect": {
+        "x": 416,
+        "y": 168,
+        "width": 608,
+        "height": 516
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "grid",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "section",
+      "rect": {
+        "x": 416,
+        "y": 756,
+        "width": 608,
+        "height": 148
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "grid",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "div",
+      "rect": {
+        "x": 416,
+        "y": 756,
+        "width": 608,
+        "height": 50
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "grid",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "1px solid rgb(215, 215, 215)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "ol",
+      "rect": {
+        "x": 416,
+        "y": 830,
+        "width": 608,
+        "height": 74
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "grid",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "1px solid rgb(232, 232, 232)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "li",
+      "rect": {
+        "x": 416,
+        "y": 831,
+        "width": 608,
+        "height": 73
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "list-item",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "1px solid rgb(232, 232, 232)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "aside",
+      "rect": {
+        "x": 1056,
+        "y": 0,
+        "width": 384,
+        "height": 1000
+      },
+      "text": "",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    }
+  ],
+  "texts": [
+    {
+      "tag": "a",
+      "rect": {
+        "x": 416,
+        "y": 48,
+        "width": 61,
+        "height": 23
+      },
+      "text": "lzy.dev",
+      "href": "https://lzy.dev/",
+      "style": {
+        "display": "block",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Space Mono\", \"Geist Mono Variable\", ui-monospace, monospace",
+        "fontSize": "15.2px",
+        "fontWeight": "700",
+        "lineHeight": "22.8px",
+        "letterSpacing": "-0.608px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "p",
+      "rect": {
+        "x": 922,
+        "y": 48,
+        "width": 102,
+        "height": 24
+      },
+      "text": "personal site",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(115, 115, 115)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Geist Mono Variable\", ui-monospace, monospace",
+        "fontSize": "11.52px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.9216px",
+        "textAlign": "start",
+        "textTransform": "uppercase",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(115, 115, 115)",
+        "borderRight": "0px solid rgb(115, 115, 115)",
+        "borderBottom": "0px solid rgb(115, 115, 115)",
+        "borderLeft": "0px solid rgb(115, 115, 115)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "p",
+      "rect": {
+        "x": 416,
+        "y": 237,
+        "width": 608,
+        "height": 24
+      },
+      "text": "home",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(115, 115, 115)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Geist Mono Variable\", ui-monospace, monospace",
+        "fontSize": "11.52px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.9216px",
+        "textAlign": "start",
+        "textTransform": "uppercase",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(115, 115, 115)",
+        "borderRight": "0px solid rgb(115, 115, 115)",
+        "borderBottom": "0px solid rgb(115, 115, 115)",
+        "borderLeft": "0px solid rgb(115, 115, 115)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "h1",
+      "rect": {
+        "x": 416,
+        "y": 285,
+        "width": 608,
+        "height": 259
+      },
+      "text": "notes, posts, and loose thoughts.",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "92.8px",
+        "fontWeight": "520",
+        "lineHeight": "86.304px",
+        "letterSpacing": "-6.96px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "p",
+      "rect": {
+        "x": 416,
+        "y": 567,
+        "width": 544,
+        "height": 48
+      },
+      "text": "A small index. The sides stay empty. The middle is the document.",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(115, 115, 115)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "19.2px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(115, 115, 115)",
+        "borderRight": "0px solid rgb(115, 115, 115)",
+        "borderBottom": "0px solid rgb(115, 115, 115)",
+        "borderLeft": "0px solid rgb(115, 115, 115)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "p",
+      "rect": {
+        "x": 416,
+        "y": 758,
+        "width": 80,
+        "height": 24
+      },
+      "text": "blog",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(115, 115, 115)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Geist Mono Variable\", ui-monospace, monospace",
+        "fontSize": "11.52px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.9216px",
+        "textAlign": "start",
+        "textTransform": "uppercase",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(115, 115, 115)",
+        "borderRight": "0px solid rgb(115, 115, 115)",
+        "borderBottom": "0px solid rgb(115, 115, 115)",
+        "borderLeft": "0px solid rgb(115, 115, 115)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "h2",
+      "rect": {
+        "x": 520,
+        "y": 756,
+        "width": 504,
+        "height": 24
+      },
+      "text": "posts",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "560",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.48px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "span",
+      "rect": {
+        "x": 416,
+        "y": 855,
+        "width": 80,
+        "height": 24
+      },
+      "text": "001",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(115, 115, 115)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Geist Mono Variable\", ui-monospace, monospace",
+        "fontSize": "11.52px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.9216px",
+        "textAlign": "start",
+        "textTransform": "uppercase",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(115, 115, 115)",
+        "borderRight": "0px solid rgb(115, 115, 115)",
+        "borderBottom": "0px solid rgb(115, 115, 115)",
+        "borderLeft": "0px solid rgb(115, 115, 115)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "span",
+      "rect": {
+        "x": 520,
+        "y": 855,
+        "width": 472,
+        "height": 24
+      },
+      "text": "why isaac is romani",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(17, 17, 17)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Inter Variable\", Inter, system-ui, sans-serif",
+        "fontSize": "24.8px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.992px",
+        "textAlign": "start",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(17, 17, 17)",
+        "borderRight": "0px solid rgb(17, 17, 17)",
+        "borderBottom": "0px solid rgb(17, 17, 17)",
+        "borderLeft": "0px solid rgb(17, 17, 17)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    },
+    {
+      "tag": "span",
+      "rect": {
+        "x": 1016,
+        "y": 855,
+        "width": 8,
+        "height": 24
+      },
+      "text": "↗",
+      "href": "",
+      "style": {
+        "display": "block",
+        "color": "rgb(115, 115, 115)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "",
+        "fontFamily": "\"Geist Mono Variable\", ui-monospace, monospace",
+        "fontSize": "11.52px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "0.9216px",
+        "textAlign": "start",
+        "textTransform": "uppercase",
+        "borderRadius": "0px",
+        "borderTop": "0px solid rgb(115, 115, 115)",
+        "borderRight": "0px solid rgb(115, 115, 115)",
+        "borderBottom": "0px solid rgb(115, 115, 115)",
+        "borderLeft": "0px solid rgb(115, 115, 115)",
+        "boxShadow": "",
+        "opacity": "1",
+        "objectFit": "fill"
+      }
+    }
+  ],
+  "images": [],
+  "assetUrls": [],
+  "storage": {
+    "localStorage": [],
+    "sessionStorage": []
+  },
+  "stable": {
+    "stable": true,
+    "waitedMs": 3023,
+    "reason": "dom-and-network-stable"
+  },
+  "screenshotPath": "/home/corp/lvrged/sites/experiment-v1/results/lzy-dev/lzy/artifacts/captures/original.png",
+  "captureDir": "/home/corp/lvrged/sites/experiment-v1/results/lzy-dev/lzy/artifacts/captures",
+  "assetMap": {},
+  "network": [
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.263Z",
+      "method": "GET",
+      "url": "https://lzy.dev/",
+      "resourceType": "document"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.631Z",
+      "status": 200,
+      "url": "https://lzy.dev/",
+      "contentType": "text/html"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/cdn-cgi/speculation",
+      "resourceType": "other"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/assets/0.DbR6pxyI.css",
+      "resourceType": "stylesheet"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/entry/start.cVqIEQw7.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/B4ZqBhOJ.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/CwL-nR8u.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/BMt2qBQh.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.659Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/Cu8b77TN.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/entry/app.CSYx5SN1.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/Hchq-4Sf.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/VW5puhHE.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/CWSnLWm3.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/nodes/0.BeKR558s.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/nodes/2.DFEevhRU.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.660Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/chunks/DhLUA9so.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.663Z",
+      "status": 200,
+      "url": "https://lzy.dev/cdn-cgi/speculation",
+      "contentType": "application/speculationrules+json"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.667Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/assets/0.DbR6pxyI.css",
+      "contentType": "text/css"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.728Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/assets/inter-latin-wght-normal.Dx4kXJAl.woff2",
+      "resourceType": "font"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.729Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/assets/space-mono-latin-700-normal.mWgeinG7.woff2",
+      "resourceType": "font"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.729Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/assets/geist-mono-latin-wght-normal.Cjtb1TV-.woff2",
+      "resourceType": "font"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.746Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/entry/start.cVqIEQw7.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.746Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/nodes/0.BeKR558s.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.747Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/VW5puhHE.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.752Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/BMt2qBQh.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.752Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/B4ZqBhOJ.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.752Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/Cu8b77TN.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.752Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/CWSnLWm3.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.752Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/entry/app.CSYx5SN1.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.753Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/DhLUA9so.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.753Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/CwL-nR8u.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.753Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/nodes/2.DFEevhRU.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.757Z",
+      "method": "GET",
+      "url": "https://lzy.dev/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.771Z",
+      "status": 302,
+      "url": "https://lzy.dev/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+      "contentType": ""
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.771Z",
+      "method": "GET",
+      "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/scripts/jsd/80a697ecdece/main.js?",
+      "resourceType": "script"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.788Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/chunks/Hchq-4Sf.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.799Z",
+      "method": "GET",
+      "url": "https://lzy.dev/_app/immutable/nodes/1.D5Py3n1A.js",
+      "resourceType": "script"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.801Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/assets/space-mono-latin-700-normal.mWgeinG7.woff2",
+      "contentType": "font/woff2"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.807Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/assets/inter-latin-wght-normal.Dx4kXJAl.woff2",
+      "contentType": "font/woff2"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.814Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/assets/geist-mono-latin-wght-normal.Cjtb1TV-.woff2",
+      "contentType": "font/woff2"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.816Z",
+      "status": 200,
+      "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/scripts/jsd/80a697ecdece/main.js?",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.976Z",
+      "method": "POST",
+      "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.42777222494750056:1783472723:VwO3l_GZnPWbVrYHBBKq8otR0dftdb40pjJleJ5jx8c/a17b84e89dde3181",
+      "resourceType": "xhr"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.984Z",
+      "status": 200,
+      "url": "https://lzy.dev/_app/immutable/nodes/1.D5Py3n1A.js",
+      "contentType": "application/javascript"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:36.986Z",
+      "method": "GET",
+      "url": "https://lzy.dev/favicon.ico?v=3",
+      "resourceType": "other"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:36.996Z",
+      "status": 200,
+      "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.42777222494750056:1783472723:VwO3l_GZnPWbVrYHBBKq8otR0dftdb40pjJleJ5jx8c/a17b84e89dde3181",
+      "contentType": "text/plain"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:37.027Z",
+      "status": 200,
+      "url": "https://lzy.dev/favicon.ico?v=3",
+      "contentType": "image/vnd.microsoft.icon"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:37.028Z",
+      "method": "GET",
+      "url": "https://lzy.dev/favicon.ico?v=3",
+      "resourceType": "other"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:37.029Z",
+      "status": 200,
+      "url": "https://lzy.dev/favicon.ico?v=3",
+      "contentType": "image/vnd.microsoft.icon"
+    },
+    {
+      "kind": "request",
+      "time": "2026-07-08T02:04:37.031Z",
+      "method": "GET",
+      "url": "https://lzy.dev/lzy-mark.svg?v=3",
+      "resourceType": "other"
+    },
+    {
+      "kind": "response",
+      "time": "2026-07-08T02:04:37.074Z",
+      "status": 200,
+      "url": "https://lzy.dev/lzy-mark.svg?v=3",
+      "contentType": "image/svg+xml"
+    }
+  ],
+  "console": [],
+  "capturedAt": "2026-07-08T02:04:39.899Z"
+}

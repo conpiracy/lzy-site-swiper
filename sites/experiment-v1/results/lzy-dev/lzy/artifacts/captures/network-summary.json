@@ -1,0 +1,352 @@
+[
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.263Z",
+    "method": "GET",
+    "url": "https://lzy.dev/",
+    "resourceType": "document"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.631Z",
+    "status": 200,
+    "url": "https://lzy.dev/",
+    "contentType": "text/html"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/cdn-cgi/speculation",
+    "resourceType": "other"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/assets/0.DbR6pxyI.css",
+    "resourceType": "stylesheet"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/entry/start.cVqIEQw7.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/B4ZqBhOJ.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/CwL-nR8u.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/BMt2qBQh.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.659Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/Cu8b77TN.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/entry/app.CSYx5SN1.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/Hchq-4Sf.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/VW5puhHE.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/CWSnLWm3.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/nodes/0.BeKR558s.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/nodes/2.DFEevhRU.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.660Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/chunks/DhLUA9so.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.663Z",
+    "status": 200,
+    "url": "https://lzy.dev/cdn-cgi/speculation",
+    "contentType": "application/speculationrules+json"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.667Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/assets/0.DbR6pxyI.css",
+    "contentType": "text/css"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.728Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/assets/inter-latin-wght-normal.Dx4kXJAl.woff2",
+    "resourceType": "font"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.729Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/assets/space-mono-latin-700-normal.mWgeinG7.woff2",
+    "resourceType": "font"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.729Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/assets/geist-mono-latin-wght-normal.Cjtb1TV-.woff2",
+    "resourceType": "font"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.746Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/entry/start.cVqIEQw7.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.746Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/nodes/0.BeKR558s.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.747Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/VW5puhHE.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.752Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/BMt2qBQh.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.752Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/B4ZqBhOJ.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.752Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/Cu8b77TN.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.752Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/CWSnLWm3.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.752Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/entry/app.CSYx5SN1.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.753Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/DhLUA9so.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.753Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/CwL-nR8u.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.753Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/nodes/2.DFEevhRU.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.757Z",
+    "method": "GET",
+    "url": "https://lzy.dev/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.771Z",
+    "status": 302,
+    "url": "https://lzy.dev/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "contentType": ""
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.771Z",
+    "method": "GET",
+    "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/scripts/jsd/80a697ecdece/main.js?",
+    "resourceType": "script"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.788Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/chunks/Hchq-4Sf.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.799Z",
+    "method": "GET",
+    "url": "https://lzy.dev/_app/immutable/nodes/1.D5Py3n1A.js",
+    "resourceType": "script"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.801Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/assets/space-mono-latin-700-normal.mWgeinG7.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.807Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/assets/inter-latin-wght-normal.Dx4kXJAl.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.814Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/assets/geist-mono-latin-wght-normal.Cjtb1TV-.woff2",
+    "contentType": "font/woff2"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.816Z",
+    "status": 200,
+    "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/scripts/jsd/80a697ecdece/main.js?",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.976Z",
+    "method": "POST",
+    "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.42777222494750056:1783472723:VwO3l_GZnPWbVrYHBBKq8otR0dftdb40pjJleJ5jx8c/a17b84e89dde3181",
+    "resourceType": "xhr"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.984Z",
+    "status": 200,
+    "url": "https://lzy.dev/_app/immutable/nodes/1.D5Py3n1A.js",
+    "contentType": "application/javascript"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:36.986Z",
+    "method": "GET",
+    "url": "https://lzy.dev/favicon.ico?v=3",
+    "resourceType": "other"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:36.996Z",
+    "status": 200,
+    "url": "https://lzy.dev/cdn-cgi/challenge-platform/h/b/jsd/oneshot/80a697ecdece/0.42777222494750056:1783472723:VwO3l_GZnPWbVrYHBBKq8otR0dftdb40pjJleJ5jx8c/a17b84e89dde3181",
+    "contentType": "text/plain"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:37.027Z",
+    "status": 200,
+    "url": "https://lzy.dev/favicon.ico?v=3",
+    "contentType": "image/vnd.microsoft.icon"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:37.028Z",
+    "method": "GET",
+    "url": "https://lzy.dev/favicon.ico?v=3",
+    "resourceType": "other"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:37.029Z",
+    "status": 200,
+    "url": "https://lzy.dev/favicon.ico?v=3",
+    "contentType": "image/vnd.microsoft.icon"
+  },
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:04:37.031Z",
+    "method": "GET",
+    "url": "https://lzy.dev/lzy-mark.svg?v=3",
+    "resourceType": "other"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:04:37.074Z",
+    "status": 200,
+    "url": "https://lzy.dev/lzy-mark.svg?v=3",
+    "contentType": "image/svg+xml"
+  }
+]

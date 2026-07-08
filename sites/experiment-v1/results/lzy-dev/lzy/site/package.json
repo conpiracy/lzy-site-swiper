@@ -1,0 +1,19 @@
+{
+  "name": "recreated-lzy-dev",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "@tsconfig/svelte": "^5.0.5",
+    "svelte": "^5.0.0",
+    "vite": "^6.4.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "url": "https://academy.unreel.ai/dashboard",
+    "status": 307,
+    "method": "GET",
+    "resourceType": "document",
+    "contentType": ""
+  },
+  {
+    "url": "https://academy.unreel.ai/join",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document",
+    "contentType": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/media/83afe278b6a6bb3c-s.p.2bn3s6zvc0dyp.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font",
+    "contentType": "font/woff2"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/30q37--wiv4mw.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet",
+    "contentType": "text/css; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/media/ab57efd000576a30-s.p.3fofz6dws3mg0.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font",
+    "contentType": "font/woff2"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/310vm2bl3xxpt.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/14kemgiadpxmd.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/27jktro2p5rq9.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/27dv_nt5xdr_6.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet",
+    "contentType": "text/css; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/turbopack-42qoh6q8hksq4.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/118jttk1s2-o4.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/1vvgszf16dxax.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/3cj9p54vu2_hd.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/05-c3ty_6dwfk.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/3j9ky570efn1n.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/33u0ua1cfk_c1.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/0bjpysx1xf_ws.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  },
+  {
+    "url": "https://academy.unreel.ai/sky.jpg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image",
+    "contentType": "image/jpeg"
+  },
+  {
+    "url": "https://academy.unreel.ai/?_rsc=-D3Jb5zEawfMPTX6",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/privacy?_rsc=-D3Jb5zEawfMPTX6",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/terms?_rsc=-D3Jb5zEawfMPTX6",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/icon.svg?icon.2ycjhnszgu7pg.svg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other",
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://academy.unreel.ai/?_rsc=ig7QO1A8psxw9zx7",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/privacy?_rsc=Qje2xJALFCTeZSnC",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/privacy?_rsc=KNTHUPmyQluUiwDd",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/privacy?_rsc=acgCefT6GerFVGb8",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/privacy?_rsc=sI7iqJeim5GTwzvL",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/terms?_rsc=IyuTP7JsAf1_TkQP",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/terms?_rsc=KNTHUPmyQluUiwDd",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/terms?_rsc=JXb7OlV8Ay2kwHEu",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "fetch",
+    "contentType": "text/x-component"
+  },
+  {
+    "url": "https://academy.unreel.ai/_next/static/chunks/2mnldv4j0sib4.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script",
+    "contentType": "application/javascript; charset=UTF-8"
+  }
+]

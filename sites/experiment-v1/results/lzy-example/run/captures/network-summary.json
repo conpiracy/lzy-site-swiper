@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "request",
+    "time": "2026-07-08T02:02:08.325Z",
+    "method": "GET",
+    "url": "https://example.com/",
+    "resourceType": "document"
+  },
+  {
+    "kind": "response",
+    "time": "2026-07-08T02:02:08.594Z",
+    "status": 200,
+    "url": "https://example.com/",
+    "contentType": "text/html"
+  }
+]
